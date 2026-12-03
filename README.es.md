@@ -5,7 +5,7 @@
 **Analista Funcional · Odoo ERP | Programador**<br>
 Mendoza, Argentina · Abierto a oportunidades remotas
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nicolás%20Carrasco-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicol%C3%A1s-carrasco)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Nicolás%20Carrasco-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolaslucianocarrasco)
 [![Email](https://img.shields.io/badge/Email-carrasconicolasluciano%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:carrasconicolasluciano@gmail.com)
 
 ---
